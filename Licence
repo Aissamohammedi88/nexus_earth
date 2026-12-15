@@ -1,0 +1,65 @@
+Licence commerciale NEXUS EARTH (NE-CL-1.0)
+
+Logiciel : NEXUS EARTH, y compris nexus_earth_live_v3.py, sa version compilée nexus_earth_live_v3.cpython-312.pyc, toute version antérieure ou future, et tout travail dérivé (le « Logiciel »). Titulaire des droits : Aissa Mohammedi (le « Titulaire »). Copyright © 2026 Aissa Mohammedi. Tous droits réservés.
+
+Le Logiciel n'est pas un logiciel libre ni open source. Son code peut être consulté, mais il n'est pas placé sous une licence open source. Tout droit qui n'est pas accordé expressément par cette licence est réservé au Titulaire.
+1. Définitions
+
+    Particulier : une personne physique qui utilise le Logiciel pour elle-même, à des fins personnelles, éducatives ou de recherche non commerciale, et qui n'en tire aucun revenu.
+    Entité : toute société, entreprise, administration, association, fondation, coopérative, travailleur indépendant ou groupe, quelle que soit sa taille. Cela inclut, sans s'y limiter, Google, Alphabet, Microsoft, Amazon, Meta, Apple, OpenAI, leurs filiales et sociétés liées.
+    Usage commercial : tout usage par une Entité, ou par un Particulier pour le compte d'une Entité, ainsi que tout usage qui génère, directement ou indirectement, un revenu, une économie de coûts ou un avantage commercial. Exemples : intégration dans un produit ou un service, mise à disposition en ligne (SaaS, API, hébergement), usage interne en entreprise, revente, formation de modèles d'intelligence artificielle, démonstration commerciale.
+    Bénéfice net attribuable : le bénéfice net, avant impôts, provenant de tout produit, service ou activité qui utilise, intègre, distribue ou dérive du Logiciel, en tout ou en partie. Si ce bénéfice ne peut pas être isolé, il est calculé au prorata du chiffre d'affaires de l'activité concernée.
+
+2. Usage gratuit pour les Particuliers
+
+Un Particulier peut gratuitement :
+
+    télécharger, installer et exécuter le Logiciel sur ses propres appareils ;
+    le modifier pour son seul usage personnel.
+
+Ce droit gratuit est personnel, non exclusif, non transférable et révocable en cas de violation de la présente licence. Il ne permet ni l'Usage commercial, ni la redistribution, ni la publication d'une version modifiée.
+3. Usage commercial : redevance obligatoire de 30 %
+
+Tout Usage commercial est interdit sans un contrat de licence commerciale signé avec le Titulaire.
+
+Toute Entité qui fait un Usage commercial du Logiciel doit verser au Titulaire une redevance égale à trente pour cent (30 %) du Bénéfice net attribuable. Cette obligation s'applique à toutes les Entités sans exception, quelles que soient leur taille, leur pays ou leur notoriété.
+
+Conditions de la redevance :
+
+    Paiement : chaque trimestre, au plus tard 30 jours après la fin du trimestre civil.
+    Relevé : chaque paiement doit être accompagné d'un relevé écrit qui détaille le chiffre d'affaires, les coûts et le Bénéfice net attribuable.
+    Audit : le Titulaire, ou un expert-comptable qu'il désigne, peut vérifier les comptes concernés une fois par an. Si l'audit révèle un écart de plus de 5 % en défaveur du Titulaire, l'Entité paie les frais d'audit et la différence, avec intérêts.
+    Usage sans bénéfice : une Entité qui ne réalise aucun bénéfice doit tout de même obtenir une licence écrite avant tout usage. Le Titulaire peut alors fixer un montant minimal annuel.
+    Usage passé : un Usage commercial fait sans licence donne lieu au paiement rétroactif de la redevance, avec intérêts au taux légal applicable, sans préjudice de dommages et intérêts.
+
+4. Interdictions
+
+Sauf accord écrit et signé du Titulaire, il est interdit :
+
+    de vendre, louer, sous-licencier ou redistribuer le Logiciel, modifié ou non ;
+    d'offrir le Logiciel ou ses fonctions comme service en ligne à des tiers ;
+    de supprimer ou de modifier les mentions de droits d'auteur, cette licence ou l'attribution à Aissa Mohammedi ;
+    de décompiler le fichier .pyc pour contourner la présente licence ;
+    d'utiliser le Logiciel, son code ou ses sorties pour entraîner, ajuster ou évaluer un modèle d'intelligence artificielle ;
+    de placer le Logiciel, en tout ou en partie, sous une licence open source ou libre.
+
+5. Attribution
+
+Toute utilisation autorisée doit conserver, de manière visible, la mention : « NEXUS EARTH — © Aissa Mohammedi — Licence commerciale NE-CL-1.0 ».
+6. Composants tiers
+
+Le Logiciel charge des services et bibliothèques de tiers, notamment CesiumJS et l'intégration de Windy. Ces composants restent soumis à leurs propres licences et conditions d'utilisation, que l'utilisateur doit respecter. La présente licence ne couvre que le code écrit par le Titulaire.
+7. Résiliation
+
+Toute violation de cette licence met fin automatiquement, et sans préavis, à tous les droits accordés. L'utilisateur doit alors cesser tout usage et détruire toutes ses copies. Les obligations de paiement nées avant la résiliation restent dues.
+8. Absence de garantie et limitation de responsabilité
+
+Le Logiciel est fourni « tel quel », sans garantie d'aucune sorte, expresse ou implicite, notamment de qualité marchande, d'adéquation à un usage particulier ou d'absence de contrefaçon. Les données affichées (cartes, météo, satellites, flux en direct) proviennent de tiers et peuvent être inexactes. Dans les limites permises par la loi, le Titulaire n'est responsable d'aucun dommage direct ou indirect lié à l'utilisation du Logiciel.
+9. Droit applicable et tribunaux
+
+La présente licence est régie par le droit de [province / pays à compléter]. Tout litige relève de la compétence exclusive des tribunaux de [ville à compléter].
+10. Contact pour une licence commerciale
+
+Aissa Mohammedi — [adresse courriel à compléter]
+
+Toute demande de licence commerciale, de paiement de redevance ou d'autorisation écrite doit être adressée à ce contact.
