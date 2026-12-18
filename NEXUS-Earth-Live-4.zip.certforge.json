@@ -1,0 +1,25 @@
+{
+  "payload": {
+    "schema": "certforge/v1",
+    "project": "NEXUS-Earth-Live-4.zip",
+    "holder": "Aissa Mohammedi DGK",
+    "ability": "Distribution d'un artefact logiciel scelle (integrite SHA-256)",
+    "warranty": "Le fichier « NEXUS-Earth-Live-4.zip » correspond bit-a-bit au contenu certifie",
+    "rules": [
+      "Aucune modification du nom ou des clauses apres signature",
+      "Validation obligatoire par cle publique Ed25519"
+    ],
+    "issuer": "AK Forge — fonde par Aissa Mohammedi DGK",
+    "issued_at": "2026-12-18T15:51:24Z",
+    "expires_at": "2027-12-18T15:51:24Z",
+    "artifact": {
+      "name": "NEXUS-Earth-Live-4.zip",
+      "size_bytes": 5670831,
+      "sha256": "47dd3cf4dc4d2725f52683e78660fe2870f7b1d4e0539f6a69a830cb41bbab2d"
+    }
+  },
+  "payload_sha256": "39435253d66865a4ce9fa97307e97504ba8506a8d63397bb91aa109978dae177",
+  "cert_id": "39435253d66865a4ce9fa97307e97504ba8506a8d63397bb91aa109978dae177",
+  "signature_hex": "9fde57f805bbe4c86a1370151050d20cebab9acb06dbe3d3fb1e56a32265ecd096a8ef76e7065cb23bde7f52cabbb26c489df24ab61454d69f2dc097ba93a302",
+  "public_key_hex": "08b14a8461270f3aa8282c66e4963c93d99812672a7151093a2effa5e9e99735"
+}
