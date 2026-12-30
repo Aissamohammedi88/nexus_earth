@@ -1665,12 +1665,16 @@ console.log(Object.keys(STREAMS).length + ' flux live + 2 modes (Terre / Systèm
 # ═══════════════════════════════════════════════════════════════════════════
 # SERVEUR HTTP
 # ═══════════════════════════════════════════════════════════════════════════
+def render_html():
+    return HTML.replace("__STREAMS_JSON__", json.dumps(STREAMS, ensure_ascii=False))
+
+
 class HandlerNexus(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         path = self.path.split('?')[0]
         if path in ('/', '/index.html'):
-            html = HTML.replace("__STREAMS_JSON__", json.dumps(STREAMS, ensure_ascii=False))
+            html = render_html()
             self.send_response(200)
             self.send_header('Content-Type', 'text/html; charset=utf-8')
             self.send_header('Cache-Control', 'no-cache')
