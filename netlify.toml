@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "python3 -B export_nexus_earth.py"
+  publish = "public"
+
+[[headers]]
+  for = "/streams.json"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
